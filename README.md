@@ -10,8 +10,8 @@ Tier 1 (Clean Slate). Single self-contained index.html.
 - Owner referenced (from reviews): Chase (family / resident-owned)
 
 ## Fonts (pre-assigned, wave43 manifest)
-- Display: Bagel Fat One
-- Body: Noto Serif Tibetan
+- Display: Gabarito
+- Body: Onest
 
 ## Palette
 Recycle green (#1f8048 / #16673a / #0e3f22) + roll-off gold/yellow accent (#f2b307) +
